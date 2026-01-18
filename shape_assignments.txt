@@ -1,0 +1,720 @@
+astropy/visualization/lupton_rgb.py:                f"{image.shape=}"
+astropy/timeseries/tests/test_downsample.py:    assert out.shape == (0,)
+astropy/timeseries/periodograms/bls/tests/test_bls.py:            assert v.shape == shape
+astropy/timeseries/periodograms/lombscargle_multiband/tests/test_lombscargle_multiband.py:    assert PLS.shape == shape
+astropy/timeseries/periodograms/lombscargle/tests/test_lombscargle.py:    assert PLS.shape == shape
+astropy/timeseries/periodograms/lombscargle/implementations/tests/test_mle.py:    assert X.shape == (t.shape[0], 2 + bool(bias))
+astropy/timeseries/periodograms/lombscargle/implementations/tests/test_mle.py:    assert X.shape == (t.shape[0], 1 + 2 * nterms)
+astropy/coordinates/attributes.py:        self.shape = shape
+astropy/coordinates/attributes.py:            if value.shape == () and oldvalue == 0:
+astropy/coordinates/baseframe.py:        if self.shape == ():
+astropy/coordinates/tests/test_sky_coord.py:    assert sc_item.shape == ()
+astropy/coordinates/tests/test_sky_coord.py:    assert sc_1d.shape == (1,)
+astropy/coordinates/tests/test_sky_coord.py:        assert q1.shape == q2.shape
+astropy/coordinates/tests/test_sky_coord.py:    assert np.all(ts.shape == c.shape)
+astropy/coordinates/tests/test_sky_coord.py:    assert sc.obstime.shape == (2,)
+astropy/coordinates/tests/test_funcs.py:    assert tmp.shape == expected_shape
+astropy/coordinates/tests/test_funcs.py:        assert tmp.differentials["s"].shape == expected_shape
+astropy/coordinates/tests/test_frames.py:    assert a1.obstime.shape == (3, 10)
+astropy/coordinates/tests/test_frames.py:    assert a1.temperature.shape == (3, 10)
+astropy/coordinates/tests/test_frames.py:    assert a1.shape == (3, 10)
+astropy/coordinates/tests/test_frames.py:    assert i.shape == (1,)
+astropy/coordinates/tests/test_frames.py:    assert iclone.shape == ()
+astropy/coordinates/tests/test_frames.py:    assert aa.shape == ()
+astropy/coordinates/tests/test_frames.py:    assert aaclone.shape == (1,)
+astropy/coordinates/tests/test_frames.py:    assert coo1.shape == (3, 1)
+astropy/coordinates/tests/test_frames.py:    assert fk5.shape == (12,)
+astropy/coordinates/tests/test_frames.py:    assert coo2.shape == (3, 12)
+astropy/coordinates/tests/test_frames.py:    assert c.shape == (2,)
+astropy/coordinates/tests/test_frames.py:    assert c.shape == (2,)
+astropy/coordinates/tests/test_frames.py:    assert i.shape == ()
+astropy/coordinates/tests/test_frames.py:    assert i.shape == (0,)
+astropy/coordinates/tests/test_frames.py:    assert fk5.shape == (0,)
+astropy/coordinates/tests/test_frames.py:    assert frame.someval.shape == (3,)
+astropy/coordinates/tests/test_frames.py:    assert frame.someval.shape == (3,)
+astropy/coordinates/tests/test_frames.py:    assert frame0.someval.shape == (3,)
+astropy/coordinates/tests/test_frames.py:    assert result.shape == np.broadcast_shapes(s1, s2)
+astropy/coordinates/tests/test_frames.py:    assert coord2.shape == (50,)
+astropy/coordinates/tests/test_frames.py:    ).spherical_offsets_by(2 * u.deg, 2 * u.deg).shape == (3,)
+astropy/coordinates/tests/test_frames.py:    assert scop.shape == shape
+astropy/coordinates/tests/test_frames.py:    assert scom.shape == shape
+astropy/coordinates/tests/test_erfa_astrom.py:            assert without_interp.shape == shape
+astropy/coordinates/tests/test_erfa_astrom.py:            assert with_interp.shape == shape
+astropy/coordinates/tests/test_erfa_astrom.py:    assert aa_coord.shape == aa_coord_interp.shape
+astropy/coordinates/tests/test_distance.py:    assert d.shape == (2,)
+astropy/coordinates/tests/test_representation.py:        assert s2.shape == (3, 3)
+astropy/coordinates/tests/test_representation.py:        assert s3.shape == (3, 3)
+astropy/coordinates/tests/test_representation.py:        assert s4.shape == (3, 3)
+astropy/coordinates/tests/test_representation.py:        assert rep.xyz.shape == rep.differentials["s"].d_xyz.shape
+astropy/coordinates/tests/test_earth.py:        assert loc_slice2.shape == (2,)
+astropy/coordinates/tests/test_earth.py:        assert loc_x.shape == locwgs72.shape
+astropy/coordinates/tests/test_polarization.py:    assert sk.symbol.shape == (512, 256, 4)
+astropy/coordinates/tests/test_polarization.py:    assert unbroadcast(sk.value).shape == (4,)
+astropy/coordinates/tests/test_polarization.py:    assert unbroadcast(sk.symbol).shape == (4,)
+astropy/coordinates/tests/test_polarization.py:    assert sk2.symbol.shape == (512, 256, 4)
+astropy/coordinates/tests/test_polarization.py:    assert unbroadcast(sk2.value).shape == (4,)
+astropy/coordinates/tests/test_polarization.py:    assert unbroadcast(sk2.symbol).shape == (4,)
+astropy/coordinates/tests/test_representation_arithmetic.py:        assert s2.shape == (2, self.spherical.shape[0])
+astropy/coordinates/tests/test_representation_arithmetic.py:        assert r2.shape == (2, in_rep.shape[0])
+astropy/coordinates/tests/test_representation_arithmetic.py:        assert r_dot_r.shape == in_rep.shape
+astropy/coordinates/tests/test_representation_arithmetic.py:        assert r_dot_r_rev.shape == in_rep.shape
+astropy/coordinates/tests/test_representation_arithmetic.py:        assert u_dot_u.shape == self.unit_spherical.shape
+astropy/coordinates/tests/test_representation_arithmetic.py:        assert r_cross_uv.shape == (3, 7)
+astropy/coordinates/tests/test_velocity_corrs.py:    assert rvc0.shape == ()
+astropy/coordinates/tests/test_velocity_corrs.py:    assert rvcs.shape == (10,)
+astropy/coordinates/tests/accuracy/test_ecliptic.py:    assert bary_arr.shape == ra.shape
+astropy/coordinates/tests/accuracy/test_ecliptic.py:    assert helio_arr.shape == ra.shape
+astropy/coordinates/tests/accuracy/test_ecliptic.py:    assert geo_arr.shape == ra.shape
+astropy/coordinates/tests/accuracy/test_ecliptic.py:    assert bary_icrs.shape == test_icrs.shape
+astropy/coordinates/tests/accuracy/test_ecliptic.py:    assert helio_icrs.shape == test_icrs.shape
+astropy/coordinates/tests/accuracy/test_ecliptic.py:    assert geo_gcrs.shape == test_gcrs.shape
+astropy/coordinates/tests/test_arrays.py:    assert g.l.shape == arrshape
+astropy/coordinates/tests/test_arrays.py:    assert c2.ra.shape == arrshape
+astropy/coordinates/tests/test_arrays.py:    assert fk4.ra.shape == arrshape
+astropy/coordinates/tests/test_arrays.py:    assert cfk4.ra.shape == arrshape
+astropy/coordinates/tests/test_arrays.py:        assert c.shape == (length,)
+astropy/coordinates/tests/test_arrays.py:    assert c.shape == ()
+astropy/coordinates/tests/test_representation_methods.py:        assert s0_ravel.shape == (self.s0.size,)
+astropy/coordinates/tests/test_representation_methods.py:        assert s0_ravel.differentials["s"].shape == (self.s0.size,)
+astropy/coordinates/tests/test_representation_methods.py:        assert s1_ravel.shape == (self.s1.size,)
+astropy/coordinates/tests/test_representation_methods.py:        assert s1_ravel.differentials["s"].shape == (self.s1.size,)
+astropy/coordinates/tests/test_representation_methods.py:        assert s0_copy.shape == self.s0.shape
+astropy/coordinates/tests/test_representation_methods.py:        assert s0_flatten.shape == (self.s0.size,)
+astropy/coordinates/tests/test_representation_methods.py:        assert s0_diff.shape == (self.s0.size,)
+astropy/coordinates/tests/test_representation_methods.py:        assert s1_flatten.shape == (self.s1.size,)
+astropy/coordinates/tests/test_representation_methods.py:        assert s0_transpose.shape == (7, 6)
+astropy/coordinates/tests/test_representation_methods.py:        assert s0_diff.shape == s0_transpose.shape
+astropy/coordinates/tests/test_representation_methods.py:        assert s1_transpose.shape == (7, 6)
+astropy/coordinates/tests/test_representation_methods.py:        assert s1_diff.shape == s1_transpose.shape
+astropy/coordinates/tests/test_representation_methods.py:        assert c0_T.shape == (7, 6)
+astropy/coordinates/tests/test_representation_methods.py:        assert s0_diagonal.shape == (6,)
+astropy/coordinates/tests/test_representation_methods.py:        assert s0_diff.shape == s0_diagonal.shape
+astropy/coordinates/tests/test_representation_methods.py:        assert s1_swapaxes.shape == (7, 6)
+astropy/coordinates/tests/test_representation_methods.py:        assert s1_diff.shape == s1_swapaxes.shape
+astropy/coordinates/tests/test_representation_methods.py:        assert s0_reshape.shape == (2, 3, 7)
+astropy/coordinates/tests/test_representation_methods.py:        assert s0_diff.shape == s0_reshape.shape
+astropy/coordinates/tests/test_representation_methods.py:        assert s1_reshape.shape == (3, 2, 7)
+astropy/coordinates/tests/test_representation_methods.py:        assert s1_diff.shape == s1_reshape.shape
+astropy/coordinates/tests/test_representation_methods.py:        assert s1_reshape2.shape == (3, 14)
+astropy/coordinates/tests/test_representation_methods.py:        assert s1_reshape2.distance.shape == (3, 14)
+astropy/coordinates/tests/test_representation_methods.py:        assert s0_squeeze.shape == (3, 2, 7)
+astropy/coordinates/tests/test_representation_methods.py:        assert s0_diff.shape == s0_squeeze.shape
+astropy/coordinates/tests/test_representation_methods.py:        assert s0_adddim.shape == (6, 1, 7)
+astropy/coordinates/tests/test_representation_methods.py:        assert s0_diff.shape == s0_adddim.shape
+astropy/coordinates/tests/test_representation_methods.py:        assert s0_take.shape == (2,)
+astropy/coordinates/tests/test_representation_methods.py:        assert s0_diff.shape == s0_take.shape
+astropy/coordinates/tests/test_representation_methods.py:        assert s0_broadcast.shape == (3, 6, 7)
+astropy/coordinates/tests/test_representation_methods.py:        assert s0_diff.shape == s0_broadcast.shape
+astropy/coordinates/tests/test_representation_methods.py:        self.s0.shape = (2, 3, 7)
+astropy/coordinates/tests/test_representation_methods.py:        assert self.s0.shape == (2, 3, 7)
+astropy/coordinates/tests/test_representation_methods.py:        assert self.s0.lon.shape == (2, 3, 7)
+astropy/coordinates/tests/test_representation_methods.py:        assert self.s0.lat.shape == (2, 3, 7)
+astropy/coordinates/tests/test_representation_methods.py:        assert self.s0.distance.shape == (2, 3, 7)
+astropy/coordinates/tests/test_representation_methods.py:        assert self.diff.shape == (2, 3, 7)
+astropy/coordinates/tests/test_representation_methods.py:        assert self.diff.d_lon.shape == (2, 3, 7)
+astropy/coordinates/tests/test_representation_methods.py:        assert self.diff.d_lat.shape == (2, 3, 7)
+astropy/coordinates/tests/test_representation_methods.py:        assert self.diff.d_distance.shape == (2, 3, 7)
+astropy/coordinates/tests/test_representation_methods.py:        self.s1.shape = (2, 3, 7)
+astropy/coordinates/tests/test_representation_methods.py:        assert self.s1.shape == (2, 3, 7)
+astropy/coordinates/tests/test_representation_methods.py:        assert self.s1.lon.shape == (2, 3, 7)
+astropy/coordinates/tests/test_representation_methods.py:        assert self.s1.lat.shape == (2, 3, 7)
+astropy/coordinates/tests/test_representation_methods.py:        assert self.s1.distance.shape == (2, 3, 7)
+astropy/coordinates/tests/test_representation_methods.py:            self.s1.shape = (1,)
+astropy/coordinates/tests/test_representation_methods.py:            self.s1.shape = (42,)
+astropy/coordinates/tests/test_representation_methods.py:        assert self.s1.shape == oldshape
+astropy/coordinates/tests/test_representation_methods.py:        assert self.s1.lon.shape == oldshape
+astropy/coordinates/tests/test_representation_methods.py:        assert self.s1.lat.shape == oldshape
+astropy/coordinates/tests/test_representation_methods.py:        assert self.s1.distance.shape == oldshape
+astropy/coordinates/tests/test_representation_methods.py:            s2.shape = (42,)
+astropy/coordinates/tests/test_representation_methods.py:        assert s2.shape == oldshape
+astropy/coordinates/tests/test_representation_methods.py:        assert s2.lon.shape == oldshape
+astropy/coordinates/tests/test_representation_methods.py:        assert s2.lat.shape == oldshape
+astropy/coordinates/tests/test_representation_methods.py:        assert s2.distance.shape == oldshape
+astropy/coordinates/tests/test_representation_methods.py:        assert s0_broadcast.shape == (3, 6, 7)
+astropy/coordinates/tests/test_representation_methods.py:        assert s0_diff.shape == s0_broadcast.shape
+astropy/coordinates/tests/test_representation_methods.py:        assert s1_broadcast.shape == (3, 6, 7)
+astropy/coordinates/tests/test_representation_methods.py:        assert s1_diff.shape == s1_broadcast.shape
+astropy/coordinates/tests/test_representation_methods.py:        assert s1_broadcast.distance.shape == (3, 6, 7)
+astropy/coordinates/tests/test_representation_methods.py:        assert s0_10.shape == (self.s0.shape[1], self.s0.shape[0])
+astropy/coordinates/tests/test_representation_methods.py:        assert s0_10.shape == (self.s0.shape[1], self.s0.shape[0])
+astropy/coordinates/tests/test_shape_manipulation.py:        assert s0_0101.shape == (1, 1)
+astropy/coordinates/tests/test_shape_manipulation.py:        assert s0_0101_00.shape == ()
+astropy/coordinates/tests/test_shape_manipulation.py:        assert s0_0101_00.data.lon.shape == ()
+astropy/coordinates/tests/test_shape_manipulation.py:        assert s1_0101.shape == (1, 1)
+astropy/coordinates/tests/test_shape_manipulation.py:        assert s1_0101_00.shape == ()
+astropy/coordinates/tests/test_shape_manipulation.py:        assert s1_0101_00.obstime.shape == ()
+astropy/coordinates/tests/test_shape_manipulation.py:        assert s2_0101.shape == (1, 1)
+astropy/coordinates/tests/test_shape_manipulation.py:        assert s3_0101.shape == (1, 1)
+astropy/coordinates/tests/test_shape_manipulation.py:        assert s3_0101.obstime.shape == (1, 1)
+astropy/coordinates/tests/test_shape_manipulation.py:        assert sc_0101.shape == (1, 1)
+astropy/coordinates/tests/test_shape_manipulation.py:        assert s0_ravel.shape == (self.s0.size,)
+astropy/coordinates/tests/test_shape_manipulation.py:        assert s1_ravel.shape == (self.s1.size,)
+astropy/coordinates/tests/test_shape_manipulation.py:        assert s2_ravel.shape == (self.s2.size,)
+astropy/coordinates/tests/test_shape_manipulation.py:        assert s3_ravel.shape == (42,)  # cannot use .size on frame w/o data.
+astropy/coordinates/tests/test_shape_manipulation.py:        assert sc_ravel.shape == (self.sc.size,)
+astropy/coordinates/tests/test_shape_manipulation.py:        assert s0_flatten.shape == (self.s0.size,)
+astropy/coordinates/tests/test_shape_manipulation.py:        assert s1_flatten.shape == (self.s1.size,)
+astropy/coordinates/tests/test_shape_manipulation.py:        assert s0_transpose.shape == (7, 6)
+astropy/coordinates/tests/test_shape_manipulation.py:        assert s1_transpose.shape == (7, 6)
+astropy/coordinates/tests/test_shape_manipulation.py:        assert s1_T.shape == (7, 6)
+astropy/coordinates/tests/test_shape_manipulation.py:        assert s0_diagonal.shape == (6,)
+astropy/coordinates/tests/test_shape_manipulation.py:        assert s1_swapaxes.shape == (7, 6)
+astropy/coordinates/tests/test_shape_manipulation.py:        assert s1_swapaxes.location.shape == (7, 6)
+astropy/coordinates/tests/test_shape_manipulation.py:        assert s0_reshape.shape == (2, 3, 7)
+astropy/coordinates/tests/test_shape_manipulation.py:        assert s1_reshape.shape == (3, 2, 7)
+astropy/coordinates/tests/test_shape_manipulation.py:        assert s1_reshape2.shape == (3, 14)
+astropy/coordinates/tests/test_shape_manipulation.py:        assert s2_reshape.shape == (3, 2, 7)
+astropy/coordinates/tests/test_shape_manipulation.py:        assert s3_reshape.shape == (3, 2, 7)
+astropy/coordinates/tests/test_shape_manipulation.py:        assert sc_reshape.shape == (3, 2, 7)
+astropy/coordinates/tests/test_shape_manipulation.py:        assert sc_reshape2.shape == (3, 14)
+astropy/coordinates/tests/test_shape_manipulation.py:        assert s0_squeeze.shape == (3, 2, 7)
+astropy/coordinates/tests/test_shape_manipulation.py:        assert s0_adddim.shape == (6, 1, 7)
+astropy/coordinates/tests/test_shape_manipulation.py:        assert s0_take.shape == (2,)
+astropy/coordinates/tests/test_shape_manipulation.py:        assert s1_broadcast.shape == (20, 6, 7)
+astropy/coordinates/tests/test_regression.py:    assert sc.transform_to(aa).shape == ()
+astropy/coordinates/tests/test_regression.py:    assert sc2.transform_to(aa).shape == ()
+astropy/coordinates/tests/test_regression.py:    assert icoo.transform_to(aa).shape == ()
+astropy/coordinates/tests/test_regression.py:    assert icoo2.transform_to(aa).shape == ()
+astropy/coordinates/tests/test_regression.py:    assert suncoo.shape == (len(times),)
+astropy/coordinates/tests/test_regression.py:    assert suncoo2.shape == times2.shape
+astropy/coordinates/tests/test_regression.py:    assert sc[0].obstime.shape == ()
+astropy/coordinates/tests/test_regression.py:        assert p.shape == v.shape == t.shape
+astropy/coordinates/solar_system.py:            body_posvel_bary.shape = body_posvel_bary.shape[:2] + jd1_shape
+astropy/coordinates/representation/base.py:                    val.shape = shape
+astropy/coordinates/representation/base.py:                        val2.shape = oldshape
+astropy/coordinates/representation/base.py:                self.differentials[k].shape = shape
+astropy/coordinates/representation/base.py:                self.differentials[k].shape = orig_shape
+astropy/coordinates/earth.py:        if self.shape == ():
+astropy/wcs/tests/test_utils.py:    assert matrix.shape == (4, 3)
+astropy/wcs/tests/test_utils.py:    assert x.shape == ()
+astropy/wcs/tests/test_utils.py:    assert y.shape == ()
+astropy/wcs/tests/test_utils.py:    assert z.shape == ()
+astropy/wcs/tests/test_utils.py:    assert X2.shape == (30, 20, 10)
+astropy/wcs/tests/test_utils.py:    assert Y2.shape == (30, 20, 10)
+astropy/wcs/tests/test_utils.py:    assert Z2.shape == (30, 20, 10)
+astropy/wcs/tests/test_utils.py:    assert unbroadcast(X2).shape == (30, 1, 10)
+astropy/wcs/tests/test_utils.py:    assert unbroadcast(Y2).shape == (30, 1, 10)
+astropy/wcs/tests/test_utils.py:    assert unbroadcast(Z2).shape == (20, 1)
+astropy/wcs/tests/test_utils.py:    assert X2.shape == (30, 20, 10)
+astropy/wcs/tests/test_utils.py:    assert Y2.shape == (30, 20, 10)
+astropy/wcs/tests/test_utils.py:    assert Z2.shape == (30, 20, 10)
+astropy/wcs/tests/test_utils.py:    assert unbroadcast(X3).shape == (30, 1, 10)
+astropy/wcs/tests/test_utils.py:    assert unbroadcast(Y3).shape == (20, 1)
+astropy/wcs/tests/test_utils.py:    assert unbroadcast(Z3).shape == (30, 1, 10)
+astropy/wcs/tests/test_utils.py:    assert x.shape == ()
+astropy/wcs/tests/test_utils.py:    assert y.shape == ()
+astropy/wcs/tests/test_utils.py:    assert X2.shape == (20, 10)
+astropy/wcs/tests/test_utils.py:    assert Y2.shape == (20, 10)
+astropy/wcs/tests/test_utils.py:    assert unbroadcast(X2).shape == (20, 10)
+astropy/wcs/tests/test_utils.py:    assert x.shape == ()
+astropy/wcs/tests/test_utils.py:    assert x.shape == (10,)
+astropy/wcs/tests/test_utils.py:    assert x.shape == (4, 10)
+astropy/wcs/tests/test_utils.py:    assert unbroadcast(x).shape == (10,)
+astropy/wcs/tests/test_wcs.py:        assert result.shape == (100, 3)
+astropy/wcs/tests/test_wcs.py:    assert xw.shape == (2, 3, 4)
+astropy/wcs/tests/test_wcs.py:    assert yw.shape == (2, 3, 4)
+astropy/wcs/tests/test_wcs.py:    assert xp.shape == (2, 3, 4)
+astropy/wcs/tests/test_wcs.py:    assert yp.shape == (2, 3, 4)
+astropy/wcs/tests/test_wcs.py:    assert xp.shape == (2, 3, 4)
+astropy/wcs/tests/test_wcs.py:    assert yp.shape == (2, 3, 4)
+astropy/wcs/tests/test_wcs.py:    assert xw.shape == (42, 1)
+astropy/wcs/tests/test_wcs.py:    assert xw.shape == (42,)
+astropy/wcs/tests/test_wcs.py:    assert result[0].shape == ()
+astropy/wcs/tests/test_wcs.py:    assert result[0].shape == (1,)
+astropy/wcs/tests/test_wcsprm.py:    assert w.cd.shape == (3, 3)
+astropy/wcs/tests/test_wcsprm.py:    assert w.get_pc().shape == (3, 3)
+astropy/wcs/tests/test_wcsprm.py:    assert w.get_cdelt().shape == (3,)
+astropy/wcs/wcs.py:            if xy.shape == () or len(xy.shape) == 1:
+astropy/io/misc/tests/test_parquet.py:    assert np.all(t2["a"].shape == np.array(values).shape)
+astropy/io/misc/tests/test_parquet.py:    assert np.all(t2["a"].shape == np.array(values).shape)
+astropy/io/misc/tests/test_parquet.py:        assert np.all(t2[str(dtype) + "_arr"].shape == np.array(arr_values).shape)
+astropy/io/misc/tests/test_yaml.py:    assert c.shape == cy.shape
+astropy/io/misc/tests/test_yaml.py:    assert c.shape == cy.shape
+astropy/io/ascii/ecsv.py:                col.shape = json.loads(subtype[idx:])
+astropy/io/ascii/ecsv.py:                    col.shape = ()
+astropy/io/ascii/tests/test_ecsv.py:    assert t2["a"].shape == t["a"].shape
+astropy/io/ascii/tests/test_ecsv.py:        assert t2[col].shape == t[col].shape
+astropy/io/ascii/tests/test_ecsv.py:    assert obj1.shape == obj2.shape
+astropy/io/ascii/tests/test_ecsv.py:            assert col.shape == (16,)
+astropy/io/ascii/tests/test_ecsv.py:            assert col.shape == (16, 3)
+astropy/io/ascii/tests/test_ecsv.py:            assert col.shape == (16,)
+astropy/io/ascii/tests/test_tdat.py:    assert obj1.shape == obj2.shape
+astropy/io/ascii/core.py:        self.shape = []
+astropy/io/fits/util.py:                b.shape = -1, b.shape[-1]
+astropy/io/fits/hdu/compressed/tests/test_compressed.py:        hdul[1].data.shape = (42, 10)
+astropy/io/fits/hdu/compressed/tests/test_compressed.py:        assert hdul[1].shape == (42, 10)
+astropy/io/fits/hdu/compressed/tests/test_compressed.py:            assert hdul[1].shape == (300, 440)
+astropy/io/fits/hdu/compressed/tests/test_compressed.py:            assert hdul[1].shape == (120, 150)
+astropy/io/fits/hdu/compressed/tests/test_compressed.py:                assert hdulist[idx + 1].data.shape == (2**idx, 2**idx)
+astropy/io/fits/hdu/image.py:            if data.shape == ():
+astropy/io/fits/tests/test_connect.py:        assert read["x"].shape == (2, 1)
+astropy/io/fits/tests/test_table.py:        assert tbhdu.data["ORBPARM"].shape == (29, 0)
+astropy/io/fits/tests/test_table.py:        assert tbhdu.data["ORBPARM"].shape == (29, 0)
+astropy/io/fits/tests/test_table.py:            assert c1.shape == (3, 3, 2)
+astropy/io/fits/tests/test_table.py:            assert c2.shape == (3, 2)
+astropy/io/fits/tests/test_table.py:        assert t.field(1).shape == (3, 4)
+astropy/io/fits/tests/test_table.py:        assert t.field(1).shape == (3, 4, 3)
+astropy/io/fits/tests/test_table.py:            assert c.shape == (2, 1)
+astropy/io/fits/tests/test_table.py:            assert tbhdu.data["S"].shape == (5, 3, 2)
+astropy/io/fits/tests/test_table.py:                assert tbhdu2.data["S"].shape == (5, 3, 2)
+astropy/io/fits/tests/test_table.py:            assert hdulist[1].data["V_mag"].shape == (3, 1, 1)
+astropy/io/fits/tests/test_table.py:        assert field.shape == (0,)
+astropy/io/fits/tests/test_table.py:        assert data.shape == (500,)
+astropy/io/fits/tests/test_image.py:            hdul[0].data.shape = (42, 10)
+astropy/io/fits/tests/test_image.py:        assert hdul[0].shape == (42, 10)
+astropy/io/fits/tests/test_image.py:            assert hdul[0].shape == (21, 20)
+astropy/io/fits/tests/test_groups.py:            assert ghdu.data.data.shape == (len(ghdu.data),) + naxes[::-1]
+astropy/io/fits/tests/test_groups.py:            assert ghdu.data[0].data.shape == naxes[::-1]
+astropy/io/fits/tests/test_hdulist.py:                        return hdul[idx].data.shape == hdul2[idx].data.shape
+astropy/io/fits/fitsrec.py:        if self.size > 0 or self.shape == (0,):
+astropy/io/fits/fitsrec.py:                field.shape = (field.shape[0],) + dim
+astropy/io/fits/fitsrec.py:                    if raw_field.shape == dummy.shape:
+astropy/io/votable/tests/test_vo.py:        assert self.array["bitarray"].shape == (5, 3, 2)
+astropy/io/votable/tests/test_vo.py:                assert a0.shape == (3, 2)
+astropy/utils/shapes.py:        return self.shape == ()
+astropy/utils/tests/test_shapes.py:    assert z.shape == (3,)
+astropy/utils/tests/test_shapes.py:    assert z.shape == (3, 5)
+astropy/utils/tests/test_shapes.py:        self.shape = TEST_SHAPE
+astropy/utils/masked/tests/test_masked.py:        mms2.shape = mms2.shape[::-1]
+astropy/utils/masked/tests/test_masked.py:        assert mms2.shape == mms.shape[::-1]
+astropy/utils/masked/tests/test_masked.py:        assert mms2.mask.shape == mms.shape[::-1]
+astropy/utils/masked/tests/test_masked.py:        assert mms.shape == self.a.shape
+astropy/utils/masked/tests/test_masked.py:        assert mms.mask.shape == self.a.shape
+astropy/utils/masked/tests/test_masked.py:        assert ma.mask.shape == ma.shape
+astropy/utils/masked/tests/test_masked.py:        assert ma.mask.shape == ma.shape
+astropy/utils/masked/tests/test_masked.py:        assert ma.mask.shape == ma.shape
+astropy/utils/masked/tests/test_masked.py:        assert ma.mask.shape == ma.shape
+astropy/utils/masked/tests/test_masked.py:        assert ma.mask.shape == ma.shape
+astropy/utils/masked/tests/test_masked.py:        assert ma.mask.shape == ma.shape
+astropy/utils/masked/tests/test_masked.py:        assert ma.mask.shape == ma.shape
+astropy/utils/masked/tests/test_masked.py:        assert ma.mask.shape == ma.shape
+astropy/utils/masked/tests/test_masked.py:        assert ma_reshape.shape == expected_data.shape
+astropy/utils/masked/tests/test_masked.py:        ma_reshape.shape = (6,)
+astropy/utils/masked/tests/test_masked.py:        assert ma_reshape.shape == expected_data.shape
+astropy/utils/masked/tests/test_masked.py:            ma.shape = (5,)
+astropy/utils/masked/tests/test_masked.py:        assert ma.shape == self.ma.shape
+astropy/utils/masked/tests/test_masked.py:        assert ma.mask.shape == self.ma.shape
+astropy/utils/masked/tests/test_masked.py:            ma2.shape = (6,)
+astropy/utils/masked/tests/test_masked.py:        assert ma2.shape == self.ma.shape
+astropy/utils/masked/tests/test_masked.py:        assert ma2.mask.shape == self.ma.shape
+astropy/utils/masked/tests/test_masked.py:            ma3.shape = (6,)
+astropy/utils/masked/tests/test_masked.py:        assert ma3.shape == self.ma.shape
+astropy/utils/masked/tests/test_masked.py:        assert ma3.mask.shape == self.ma.shape
+astropy/utils/masked/tests/test_masked.py:        assert ma_ravel.shape == expected_data.shape
+astropy/utils/masked/tests/test_masked.py:        assert ma_transpose.shape == expected_data.shape
+astropy/utils/masked/tests/test_masked.py:        assert result.shape == ()
+astropy/utils/masked/tests/test_masked.py:        assert self.mb[0].shape == ()
+astropy/utils/masked/tests/test_masked.py:        assert self.msb[0].shape == ()
+astropy/utils/masked/tests/test_masked.py:        assert self.msc[0].shape == ()
+astropy/utils/masked/tests/test_function_helpers.py:        assert o.shape == o.mask.shape == so.shape == so.mask.shape == (1,)
+astropy/utils/masked/tests/test_function_helpers.py:        assert o.shape == o.mask.shape == so.shape == so.mask.shape == (1, 1)
+astropy/utils/masked/tests/test_function_helpers.py:        assert o.shape == o.mask.shape == so.shape == so.mask.shape == (1, 1, 1)
+astropy/utils/masked/tests/test_function_helpers.py:        assert o.shape == o.mask.shape == (2,)
+astropy/utils/masked/tests/test_function_helpers.py:        assert o.shape == (2, 3)
+astropy/utils/masked/tests/test_function_helpers.py:        assert o2.shape == (2, 3)
+astropy/utils/masked/tests/test_functions.py:        assert ba.shape == shape
+astropy/utils/masked/tests/test_functions.py:        assert ba.mask.shape == shape
+astropy/utils/masked/tests/test_functions.py:        assert ba.shape == shape
+astropy/utils/masked/tests/test_functions.py:        assert ba.mask.shape == shape
+astropy/utils/masked/function_helpers.py:    if a.shape == ():
+astropy/utils/masked/function_helpers.py:    result.shape = element.shape
+astropy/utils/masked/core.py:        self._mask.shape = shape
+astropy/utils/masked/core.py:            self._mask.shape = old_shape
+astropy/utils/masked/core.py:        if self.shape == () and self.mask:
+astropy/utils/iers/tests/test_iers.py:        assert delta.shape == (self.N,)
+astropy/nddata/mixins/ndslicing.py:        if self.data.shape == ():
+astropy/nddata/mixins/tests/test_ndarithmetic.py:        assert data1.shape == nd.data.shape
+astropy/nddata/mixins/tests/test_ndarithmetic.py:        assert data2.shape == nd.data.shape
+astropy/nddata/mixins/tests/test_ndarithmetic.py:        assert data1.shape == nd.data.shape
+astropy/nddata/mixins/tests/test_ndarithmetic.py:        assert data2.shape == nd.data.shape
+astropy/nddata/mixins/tests/test_ndarithmetic.py:    assert out.data.shape == ref.shape
+astropy/nddata/mixins/tests/test_ndarithmetic.py:    assert out.data.shape == nddata.data.shape == ref.shape
+astropy/nddata/mixins/tests/test_ndarithmetic.py:    assert out.data.shape == ref.shape
+astropy/nddata/mixins/tests/test_ndarithmetic.py:    assert out.data.shape == nddata.data.shape
+astropy/nddata/mixins/tests/test_ndarithmetic.py:    assert out.data.shape == ref_dat.shape
+astropy/nddata/mixins/tests/test_ndarithmetic.py:    assert out.data.shape == ref_dat.shape
+astropy/nddata/tests/test_nddata.py:    assert nd.data.shape == (10, 10)
+astropy/nddata/tests/test_nddata.py:            self.shape = 5
+astropy/nddata/tests/test_utils.py:            assert c.data.shape == (3, 3)
+astropy/nddata/tests/test_utils.py:        assert c.data.shape == (3, 3)
+astropy/nddata/tests/test_utils.py:        assert c.data.shape == (2, 2)
+astropy/nddata/tests/test_utils.py:        assert c.data.shape == (2, 2)
+astropy/nddata/tests/test_utils.py:        assert c.data.shape == (3, 3)
+astropy/nddata/tests/test_utils.py:        assert c.data.shape == (3, 3)
+astropy/nddata/tests/test_utils.py:        assert c.data.shape == (3, 3)
+astropy/nddata/tests/test_blocks.py:        assert reshaped.shape == (8, 2)
+astropy/nddata/tests/test_blocks.py:        assert reshaped.shape == (4, 4)
+astropy/nddata/tests/test_blocks.py:        assert reshaped.shape == (2, 8)
+astropy/nddata/tests/test_blocks.py:        assert reshaped.shape == (2, 2, 2, 2)
+astropy/nddata/tests/test_blocks.py:        assert reshaped.shape == (4, 4, 2, 2)
+astropy/nddata/tests/test_blocks.py:        assert reshaped.shape == (2, 2, 4, 4)
+astropy/nddata/tests/test_blocks.py:        assert reshaped.shape == (2, 2, 2, 2, 2, 2)
+astropy/nddata/tests/test_blocks.py:        assert reshaped.shape == (1, 3, 2, 2, 1, 2)
+astropy/nddata/tests/test_ccddata.py:    assert ccd_data.shape == (DEFAULT_DATA_SIZE, DEFAULT_DATA_SIZE)
+astropy/nddata/tests/test_ccddata.py:    assert cd.shape == (DEFAULT_DATA_SIZE, DEFAULT_DATA_SIZE)
+astropy/nddata/tests/test_ccddata.py:    assert ccd.data.shape == (5, 5)
+astropy/nddata/tests/test_ccddata.py:    assert ccd_after.flags.shape == ccd_data.flags.shape
+astropy/nddata/tests/test_ccddata.py:    assert ccd_after.flags.shape == ccd_data.flags.shape
+astropy/nddata/tests/test_compat.py:    assert nd.shape == (10, 10)
+astropy/nddata/tests/test_compat.py:    assert nd.shape == (10, 10)
+astropy/nddata/tests/test_compat.py:    assert nd.shape == (10, 10)
+astropy/nddata/tests/test_compat.py:    assert nd.shape == (10, 10)
+astropy/nddata/tests/test_covariance.py:    assert cov.data_index_map.shape == data_shape, "Bad index map shape"
+astropy/nddata/tests/test_covariance.py:    assert sub_cov.shape == (3, 3), "Incorrect covariance submatrix shape"
+astropy/nddata/tests/test_covariance.py:    assert sub_cov.shape == (3, 3), "Incorrect covariance submatrix shape"
+astropy/nddata/nduncertainty.py:    # if arr.shape == (6, 5, 4, 3, 2) and we're preserving axes (1, 2),
+astropy/nddata/nduncertainty.py:    # For example, if arr.shape == (6, 5, 4, 3, 2) and we're preserving axes (1, 2),
+astropy/nddata/flag_collection.py:            self.shape = kwargs.pop("shape")
+astropy/nddata/flag_collection.py:            if value.shape == self.shape:
+astropy/nddata/utils.py:        self.shape = self.data.shape
+astropy/modeling/convolution.py:            if not all(args[index].shape == output_shape for index in not_scalar):
+astropy/modeling/tests/test_physical_models.py:    assert flux.shape == (3, 4)
+astropy/modeling/tests/test_input.py:        assert y1.shape == (20,)
+astropy/modeling/tests/test_input.py:        assert y1.shape == (20, 2)
+astropy/modeling/tests/test_input.py:        assert z.shape == (10, 10)
+astropy/modeling/tests/test_input.py:        assert z.shape == (2, 10, 10)
+astropy/modeling/tests/test_bounding_box.py:        assert output.shape == input_shape
+astropy/modeling/tests/test_bounding_box.py:        assert output.shape == input_shape
+astropy/modeling/tests/test_bounding_box.py:        assert output.shape == input_shape
+astropy/modeling/tests/test_bounding_box.py:        assert output.shape == input_shape
+astropy/modeling/tests/test_bounding_box.py:        assert output.shape == input_shape
+astropy/modeling/tests/test_bounding_box.py:        assert output.shape == input_shape
+astropy/modeling/tests/test_bounding_box.py:        assert np.array(output).shape == (1, 13)
+astropy/modeling/tests/test_bounding_box.py:        assert np.array(output).shape == (6, 13, 7)
+astropy/modeling/tests/test_core.py:    assert output.shape == (2,)
+astropy/modeling/tests/test_core.py:    assert output.shape == (2,)
+astropy/modeling/tests/test_core.py:    assert output.shape == (1,)
+astropy/modeling/tests/test_convolution.py:    assert results.shape == (1,)
+astropy/modeling/tests/test_convolution.py:    assert results.shape == x.shape
+astropy/modeling/tests/test_convolution.py:    assert results.shape == (1,)
+astropy/modeling/tests/test_convolution.py:    assert results.shape == x.shape
+astropy/modeling/tests/test_convolution.py:    assert results.shape == x.shape
+astropy/modeling/tests/test_convolution.py:    assert results.shape == grid[0].shape
+astropy/modeling/tests/test_convolution.py:    assert results.shape == grid[1].shape
+astropy/modeling/tests/test_model_sets.py:    assert y.shape == (1, 4, 3)
+astropy/modeling/tests/test_model_sets.py:    assert p2.c0_0.shape == (1, 1, 3)
+astropy/modeling/tests/test_model_sets.py:    assert y.shape == (1, 4, 3)
+astropy/modeling/tests/test_model_sets.py:    assert p2.c0.shape == (1, 1, 3)
+astropy/modeling/tests/test_model_sets.py:    assert p2.c1.shape == (1, 1, 3)
+astropy/modeling/tests/test_model_sets.py:    assert p1.c0.shape == (1, 2)
+astropy/modeling/tests/test_model_sets.py:    assert p1.c1.shape == (1, 2)
+astropy/modeling/tests/test_model_sets.py:    assert p1.c0.shape == (2,)
+astropy/modeling/tests/test_model_sets.py:    assert p1.c1.shape == (2,)
+astropy/modeling/tests/test_model_sets.py:    assert t.coeff.shape == (2, 2, 2)
+astropy/modeling/tests/test_model_sets.py:    assert t.e.shape == (2, 2)
+astropy/modeling/tests/test_model_sets.py:    assert t.coeff.shape == (1, 2, 2, 2)
+astropy/modeling/tests/test_model_sets.py:    assert t.e.shape == (1, 2, 2)
+astropy/modeling/tests/test_model_sets.py:    assert t.coeff.shape == (2, 2, 2)
+astropy/modeling/tests/test_model_sets.py:    assert t.e.shape == (2, 2)
+astropy/modeling/tests/test_model_sets.py:    assert t.coeff.shape == (2, 2, 2)
+astropy/modeling/tests/test_model_sets.py:    assert t.e.shape == (2,)
+astropy/modeling/tests/test_model_sets.py:    assert y.shape == (2, 4)
+astropy/modeling/tests/test_model_sets.py:    assert z.shape == res.shape
+astropy/modeling/tests/test_model_sets.py:    assert y_expected.shape == (2, 10)
+astropy/modeling/tests/test_model_sets.py:    assert y_expected.shape == (2, 10)
+astropy/modeling/tests/test_parameters.py:        assert param.shape == (4,)
+astropy/modeling/tests/test_parameters.py:            param.shape = (5,)
+astropy/modeling/tests/test_parameters.py:        param.shape = (2, 2)
+astropy/modeling/tests/test_parameters.py:        assert param.shape == (2, 2)
+astropy/modeling/tests/test_parameters.py:        assert param.shape == ()
+astropy/modeling/tests/test_parameters.py:            param.shape = (5,)
+astropy/modeling/tests/test_parameters.py:        param.shape = (1,)
+astropy/modeling/tests/test_parameters.py:        assert param.shape == (1,)
+astropy/modeling/tests/test_parameters.py:            param.shape = (5,)
+astropy/modeling/tests/test_parameters.py:        param.shape = ()
+astropy/modeling/tests/test_parameters.py:        assert t.coeff.shape == ()
+astropy/modeling/tests/test_parameters.py:        assert t.e.shape == ()
+astropy/modeling/tests/test_parameters.py:        assert t.coeff.shape == ()
+astropy/modeling/tests/test_parameters.py:        assert t.e.shape == (2,)
+astropy/modeling/tests/test_parameters.py:        assert t.coeff.shape == (2,)
+astropy/modeling/tests/test_parameters.py:        assert t.e.shape == (2,)
+astropy/modeling/tests/test_parameters.py:        assert t.coeff.shape == (2, 2)
+astropy/modeling/tests/test_parameters.py:        assert t.e.shape == (2, 2)
+astropy/modeling/tests/test_parameters.py:        assert t.coeff.shape == (3, 2)
+astropy/modeling/tests/test_parameters.py:        assert t.e.shape == (3, 2)
+astropy/modeling/tests/test_parameters.py:        assert t2.coeff.shape == (2, 3)
+astropy/modeling/tests/test_parameters.py:        assert t2.e.shape == (2, 3)
+astropy/modeling/tests/test_parameters.py:        assert t.coeff.shape == (2,)
+astropy/modeling/tests/test_parameters.py:        assert t.e.shape == (2,)
+astropy/modeling/tests/test_parameters.py:        assert t.coeff.shape == (2,)
+astropy/modeling/tests/test_parameters.py:        assert t.e.shape == (2, 2)
+astropy/modeling/tests/test_parameters.py:        assert t.coeff.shape == (2, 2)
+astropy/modeling/tests/test_parameters.py:        assert t.e.shape == (2, 2)
+astropy/modeling/tests/test_parameters.py:        assert t2.coeff.shape == (2, 3)
+astropy/modeling/tests/test_parameters.py:        assert t2.e.shape == (2, 3)
+astropy/modeling/tests/test_parameters.py:        assert t.coeff.shape == (2, 2, 2)
+astropy/modeling/tests/test_parameters.py:        assert t.e.shape == (2, 2)
+astropy/modeling/tests/test_parameters.py:        assert t.coeff.shape == (2, 2, 2)
+astropy/modeling/tests/test_parameters.py:        assert t.e.shape == (2, 2, 2)
+astropy/modeling/tests/test_parameters.py:        assert t.coeff.shape == (2, 3, 2)  # note change in api
+astropy/modeling/tests/test_parameters.py:        assert t.e.shape == (3, 2)  # note change in api
+astropy/modeling/tests/test_parameters.py:        assert t4.coeff.shape == (2, 2)
+astropy/modeling/tests/test_parameters.py:        assert t4.e.shape == (2,)
+astropy/modeling/tests/test_models.py:    assert result.shape == (10, 10)
+astropy/modeling/tests/test_fitters.py:        assert y_expected.shape == (2, 10)
+astropy/modeling/tests/test_fitters.py:        assert z_expected.shape == (2, 10)
+astropy/modeling/tests/test_fitting_parallel.py:        assert param_cov_array.shape == (3, 3, 3)
+astropy/modeling/tests/test_fitting_parallel.py:        assert fitter.fit_info.shape == (3,)
+astropy/modeling/tests/test_fitting_parallel.py:        assert fit_info_subset.shape == (2,)
+astropy/modeling/tests/test_fitting_parallel.py:        assert fit_info_subset_single.shape == (1,)
+astropy/modeling/_fitting_parallel.py:        self.shape = data_shape
+astropy/modeling/parameters.py:        if val.shape == ():
+astropy/modeling/functional_models.py:        if z.shape == self._last_z.shape and np.allclose(
+astropy/modeling/fitting.py:                if weights.shape == rhs.shape:
+astropy/modeling/fitting.py:        if not (x.shape == y.shape == data_shape):
+astropy/time/tests/test_basic.py:        assert t1.isscalar is True and t1.shape == ()
+astropy/time/tests/test_basic.py:        assert t2.isscalar is False and t2.shape == val.shape
+astropy/time/tests/test_basic.py:        assert t3.isscalar is False and t3.shape == val.shape
+astropy/time/tests/test_basic.py:        assert t4.shape == np.broadcast(val, val2).shape
+astropy/time/tests/test_basic.py:        assert t.shape == (0,)
+astropy/time/tests/test_basic.py:        assert t_value.shape == (0,)
+astropy/time/tests/test_basic.py:        assert t2.shape == (0,)
+astropy/time/tests/test_basic.py:        assert t3.shape == (0,)
+astropy/time/tests/test_basic.py:        assert t5a.location.shape == ()
+astropy/time/tests/test_basic.py:        assert t5b.location.shape == (1,)
+astropy/time/tests/test_basic.py:        assert t5c.location.shape == ()
+astropy/time/tests/test_basic.py:        assert t9.shape == (0,)
+astropy/time/tests/test_basic.py:        assert t3.shape == (4, 2)
+astropy/time/tests/test_basic.py:        assert t3.location.shape == ()
+astropy/time/tests/test_basic.py:        assert t3.tdb.shape == t3.shape
+astropy/time/tests/test_basic.py:        assert t4.shape == (4, 2)
+astropy/time/tests/test_basic.py:        assert t4.location.shape == t4.shape
+astropy/time/tests/test_basic.py:        assert t4.tdb.shape == t4.shape
+astropy/time/tests/test_basic.py:        assert t5.shape == (4, 2)
+astropy/time/tests/test_basic.py:        assert t5.location.shape == t5.shape
+astropy/time/tests/test_basic.py:        assert t5.tdb.shape == t5.shape
+astropy/time/tests/test_basic.py:        assert t3.shape == (4, 3)
+astropy/time/tests/test_basic.py:        assert t3.shape == (4, 3)
+astropy/time/tests/test_basic.py:        assert t5.shape == (3, 5)
+astropy/time/tests/test_basic.py:        assert t.shape == (7, 5)
+astropy/time/tests/test_basic.py:        assert t.strftime("%Y-%m-%d %H:%M:%S").shape == tstrings.shape
+astropy/time/tests/test_basic.py:    assert t.shape == tstrings.shape
+astropy/time/tests/test_basic.py:    assert t.shape == tstrings.shape
+astropy/time/tests/test_basic.py:    assert t.shape == tstrings.shape
+astropy/time/tests/test_basic.py:    assert time.ymdhms.shape == time_shape.shape
+astropy/time/tests/test_basic.py:    assert ts.shape == (2, 2)
+astropy/time/tests/test_basic.py:    assert ts.shape == (7, 2)
+astropy/time/tests/test_basic.py:    assert ts.shape == (7, 2)
+astropy/time/tests/test_basic.py:    assert st.shape == (2,)
+astropy/time/tests/test_basic.py:    assert ts.shape == (3, 2)
+astropy/time/tests/test_basic.py:    assert ts.shape == (3, 2)
+astropy/time/tests/test_basic.py:    assert td.shape == (0,)
+astropy/time/tests/test_basic.py:    assert t.shape == (0,)
+astropy/time/tests/test_methods.py:    assert t1.shape == t2.shape
+astropy/time/tests/test_methods.py:        assert t0_ravel.shape == (self.t0.size,)
+astropy/time/tests/test_methods.py:        assert t1_ravel.shape == (self.t1.size,)
+astropy/time/tests/test_methods.py:        assert t2_ravel.shape == (self.t2.size,)
+astropy/time/tests/test_methods.py:        assert t2_ravel.location.shape == t2_ravel.shape
+astropy/time/tests/test_methods.py:        assert t0_flatten.shape == (self.t0.size,)
+astropy/time/tests/test_methods.py:        assert t1_flatten.shape == (self.t1.size,)
+astropy/time/tests/test_methods.py:        assert t2_flatten.shape == (self.t2.size,)
+astropy/time/tests/test_methods.py:        assert t2_flatten.location.shape == t2_flatten.shape
+astropy/time/tests/test_methods.py:        assert t0_transpose.shape == (5, 10)
+astropy/time/tests/test_methods.py:        assert t1_transpose.shape == (5, 10)
+astropy/time/tests/test_methods.py:        assert t2_transpose.shape == (5, 10)
+astropy/time/tests/test_methods.py:        assert t2_transpose.location.shape == t2_transpose.shape
+astropy/time/tests/test_methods.py:        assert t2_T.shape == (5, 10)
+astropy/time/tests/test_methods.py:        assert t2_T.location.shape == t2_T.location.shape
+astropy/time/tests/test_methods.py:        assert t0_diagonal.shape == (5,)
+astropy/time/tests/test_methods.py:        assert t1_diagonal.shape == (5,)
+astropy/time/tests/test_methods.py:        assert t2_diagonal.shape == (5,)
+astropy/time/tests/test_methods.py:        assert t2_diagonal.location.shape == t2_diagonal.shape
+astropy/time/tests/test_methods.py:        assert t0_swapaxes.shape == (5, 10)
+astropy/time/tests/test_methods.py:        assert t1_swapaxes.shape == (5, 10)
+astropy/time/tests/test_methods.py:        assert t2_swapaxes.shape == (5, 10)
+astropy/time/tests/test_methods.py:        assert t2_swapaxes.location.shape == t2_swapaxes.shape
+astropy/time/tests/test_methods.py:        assert t0_reshape.shape == (5, 2, 5)
+astropy/time/tests/test_methods.py:        assert t1_reshape.shape == (2, 5, 5)
+astropy/time/tests/test_methods.py:        assert t2_reshape.shape == (5, 2, 5)
+astropy/time/tests/test_methods.py:        assert t2_reshape.location.shape == t2_reshape.shape
+astropy/time/tests/test_methods.py:        assert t2_reshape2.shape == (5, 5, 2)
+astropy/time/tests/test_methods.py:        assert t2_reshape2.location.shape == t2_reshape2.shape
+astropy/time/tests/test_methods.py:        assert t2_reshape_t.shape == (5, 10)
+astropy/time/tests/test_methods.py:        assert t2_reshape_t.location.shape == t2_reshape_t.shape
+astropy/time/tests/test_methods.py:        assert t2_reshape_t_reshape.shape == (10, 5)
+astropy/time/tests/test_methods.py:        assert t2_reshape_t_reshape.location.shape == t2_reshape_t_reshape.shape
+astropy/time/tests/test_methods.py:        assert t0_squeeze.shape == (5, 2, 5)
+astropy/time/tests/test_methods.py:        assert t1_squeeze.shape == (5, 2, 5)
+astropy/time/tests/test_methods.py:        assert t2_squeeze.shape == (5, 2, 5)
+astropy/time/tests/test_methods.py:        assert t2_squeeze.location.shape == t2_squeeze.shape
+astropy/time/tests/test_methods.py:        assert t0_adddim.shape == (10, 1, 5)
+astropy/time/tests/test_methods.py:        assert t1_adddim.shape == (10, 5, 1)
+astropy/time/tests/test_methods.py:        assert t2_adddim.shape == (10, 5, 1)
+astropy/time/tests/test_methods.py:        assert t2_adddim.location.shape == t2_adddim.shape
+astropy/time/tests/test_methods.py:        assert t0_take.shape == (2,)
+astropy/time/tests/test_methods.py:        assert t1_take.shape == (10, 2)
+astropy/time/tests/test_methods.py:        assert t2_take.shape == (3, 5)
+astropy/time/tests/test_methods.py:        assert t2_take.location.shape == t2_take.shape
+astropy/time/tests/test_methods.py:        assert t2_take2.shape == (2,)
+astropy/time/tests/test_methods.py:        assert t2_take2.location.shape == t2_take2.shape
+astropy/time/tests/test_methods.py:        assert t0_broadcast.shape == (3, 10, 5)
+astropy/time/tests/test_methods.py:        assert t1_broadcast.shape == (3, 10, 5)
+astropy/time/tests/test_methods.py:        assert t2_broadcast.shape == (3, 10, 5)
+astropy/time/tests/test_methods.py:        assert t2_broadcast.location.shape == t2_broadcast.shape
+astropy/time/tests/test_methods.py:        t0_reshape.shape = (5, 2, 5)
+astropy/time/tests/test_methods.py:        assert t0_reshape.shape == (5, 2, 5)
+astropy/time/tests/test_methods.py:            t0_reshape_t.shape = (12,)  # Wrong number of elements.
+astropy/time/tests/test_methods.py:            t0_reshape_t.shape = (10, 5)  # Cannot be done without copy.
+astropy/time/tests/test_methods.py:        assert t0_reshape_t.shape == t0_reshape.T.shape
+astropy/time/tests/test_methods.py:        assert t0_reshape_t.jd1.shape == t0_reshape.T.shape
+astropy/time/tests/test_methods.py:        assert t0_reshape_t.jd2.shape == t0_reshape.T.shape
+astropy/time/tests/test_methods.py:        t1_reshape.shape = (2, 5, 5)
+astropy/time/tests/test_methods.py:        assert t1_reshape.shape == (2, 5, 5)
+astropy/time/tests/test_methods.py:        assert t1_reshape.location.shape == ()
+astropy/time/tests/test_methods.py:        self.t2.shape = (5, 2, 5)
+astropy/time/tests/test_methods.py:        assert self.t2.shape == (5, 2, 5)
+astropy/time/tests/test_methods.py:        assert self.t2.jd1.shape == (5, 2, 5)
+astropy/time/tests/test_methods.py:        assert self.t2.jd2.shape == (5, 2, 5)
+astropy/time/tests/test_methods.py:        assert self.t2.location.shape == (5, 2, 5)
+astropy/time/tests/test_methods.py:            self.t2.shape = (50,)
+astropy/time/tests/test_methods.py:        assert self.t2.jd1.shape == oldshape
+astropy/time/tests/test_methods.py:        assert self.t2.jd2.shape == oldshape
+astropy/time/tests/test_methods.py:        assert self.t2.location.shape == oldshape
+astropy/time/tests/test_methods.py:        assert t0_broadcast.shape == (3, 10, 5)
+astropy/time/tests/test_methods.py:        assert t1_broadcast.shape == (3, 10, 5)
+astropy/time/tests/test_methods.py:        assert t2_broadcast.shape == (3, 10, 5)
+astropy/time/tests/test_methods.py:        assert t2_broadcast.location.shape == t2_broadcast.shape
+astropy/time/tests/test_methods.py:        assert t0_10.shape == (self.t0.shape[1], self.t0.shape[0])
+astropy/time/tests/test_methods.py:        assert t0_10.shape == (self.t0.shape[1], self.t0.shape[0])
+astropy/time/tests/test_methods.py:        assert t0v.shape == jdv.shape
+astropy/time/tests/test_methods.py:        assert t1v.shape == jdv.shape
+astropy/time/tests/test_methods.py:        assert t1v.shape == jdv.shape
+astropy/time/tests/test_methods.py:        assert self.t0.min(0).shape == (5, 5)
+astropy/time/tests/test_methods.py:        assert self.t0.min(0, keepdims=True).shape == (1, 5, 5)
+astropy/time/tests/test_methods.py:        assert self.t0.min(1).shape == (2, 5)
+astropy/time/tests/test_methods.py:        assert self.t0.min(1, keepdims=True).shape == (2, 1, 5)
+astropy/time/tests/test_methods.py:        assert self.t0.min(2).shape == (2, 5)
+astropy/time/tests/test_methods.py:        assert self.t0.min(2, keepdims=True).shape == (2, 5, 1)
+astropy/time/tests/test_methods.py:        assert self.t0.max(0).shape == (5, 5)
+astropy/time/tests/test_methods.py:        assert self.t0.max(0, keepdims=True).shape == (1, 5, 5)
+astropy/time/tests/test_methods.py:        assert np.ptp(self.t0, axis=0).shape == (5, 5)
+astropy/time/tests/test_methods.py:        assert np.ptp(self.t0, 0, keepdims=True).shape == (1, 5, 5)
+astropy/time/tests/test_quantity_interaction.py:        assert t3.shape == q3.shape
+astropy/time/tests/test_quantity_interaction.py:        assert t3.shape == q3.shape
+astropy/time/tests/test_quantity_interaction.py:        assert phase.shape == t1.shape
+astropy/time/core.py:                    val.shape = shape
+astropy/time/core.py:                        val2.shape = oldshape
+astropy/time/formats.py:        elif val1.shape == (0,):
+astropy/time/formats.py:            and val1.shape == ()
+astropy/time/formats.py:    if jd1.shape == jd2.shape:
+astropy/time/formats.py:    if jd1.shape == shape:
+astropy/time/formats.py:    if jd2.shape == shape:
+astropy/units/tests/test_structured.py:        assert q_pv_t1.shape == ()
+astropy/units/tests/test_structured.py:        assert z.shape == self.pv.shape
+astropy/units/tests/test_structured.py:        assert z.shape == self.pv.shape
+astropy/units/tests/test_quantity.py:        assert q1.ndim == 1 and q1.shape == (10,)
+astropy/units/tests/test_quantity.py:        assert q2.ndim == 2 and q2.shape == (1, 10)
+astropy/units/tests/test_quantity.py:        assert q3.ndim == 3 and q3.shape == (1, 1, 10)
+astropy/units/tests/test_quantity_non_ufuncs.py:        assert o.shape == expected.shape
+astropy/units/tests/test_quantity_non_ufuncs.py:        assert o.shape == (1,)
+astropy/units/tests/test_quantity_non_ufuncs.py:        assert o.shape == (1, 1)
+astropy/units/tests/test_quantity_non_ufuncs.py:        assert o.shape == (1, 1, 1)
+astropy/units/tests/test_quantity_non_ufuncs.py:        assert o.shape == (3, 3)
+astropy/units/tests/test_quantity_non_ufuncs.py:        assert o1.shape == o2.shape == (3, 3, 3)
+astropy/units/tests/test_quantity_non_ufuncs.py:        assert o.shape == (3, 3)
+astropy/units/tests/test_quantity_non_ufuncs.py:        assert o2.shape == (3, 3)
+astropy/units/tests/test_quantity_non_ufuncs.py:        assert o.shape == expected.shape
+astropy/units/tests/test_quantity_non_ufuncs.py:        assert o.shape == expected.shape
+astropy/units/tests/test_quantity_non_ufuncs.py:        assert all(o.shape == x.shape for o, x in zip(out, expected))
+astropy/table/tests/test_init_table.py:        assert t["a"].shape == (2,)
+astropy/table/tests/test_init_table.py:        assert t["b"].shape == (2, 2)
+astropy/table/tests/test_init_table.py:    assert t["x1"].shape == (10,)
+astropy/table/tests/test_init_table.py:    assert t["x2"].shape == (10,)
+astropy/table/tests/test_df.py:                assert df["a"].dtype.shape == shape
+astropy/table/tests/test_df.py:                assert t2["a"].shape == colshape
+astropy/table/tests/test_pickle.py:    assert c.shape == cp.shape
+astropy/table/tests/test_table.py:        assert t["d"].shape == (3, 2, 2)
+astropy/table/tests/test_table.py:        assert t["a"].shape == (0,)
+astropy/table/tests/test_table.py:        assert t["a"].shape == (0,)
+astropy/table/tests/test_table.py:        assert t["b"].shape == (3, 2)
+astropy/table/tests/test_table.py:        assert t["b"][0].shape == (2,)
+astropy/table/tests/test_table.py:        assert t["b"].shape == (3, 2, 4)
+astropy/table/tests/test_table.py:        assert t["b"][0].shape == (2, 4)
+astropy/table/tests/test_table.py:        assert t["b"].shape == (3, 2, 4, 6)
+astropy/table/tests/test_table.py:        assert t["b"][0].shape == (2, 4, 6)
+astropy/table/tests/test_table.py:    assert t["a"].shape == (2, 3)
+astropy/table/tests/test_table.py:    assert t["b"].shape == (2, 3)
+astropy/table/tests/test_table.py:    assert t["a"].shape == (3,)
+astropy/table/tests/test_column.py:        assert c.sum(axis=0).shape == (3,)
+astropy/table/tests/test_column.py:            assert c[i0].shape == (2,)
+astropy/table/tests/test_column.py:            assert c01.shape == (1, 2)
+astropy/table/tests/test_column.py:            assert c[i0].shape == ()
+astropy/table/tests/test_column.py:            assert c01.shape == (1,)
+astropy/table/tests/test_column.py:            assert c1.data.shape == c1.mask.shape
+astropy/table/tests/test_column.py:            assert c1.data.shape == c1.mask.shape
+astropy/table/tests/test_column.py:        assert c.shape == (1, 2)
+astropy/table/tests/test_column.py:        assert subset.shape == ()
+astropy/table/tests/test_column.py:        assert subset.shape == ()
+astropy/table/tests/test_column.py:    assert c.shape == (5, 2)
+astropy/table/table.py:            isinstance(item, np.ndarray) and item.shape == () and item.dtype.kind == "i"
+astropy/table/table.py:                if data.shape == ():
+astropy/table/table.py:            isinstance(item, np.ndarray) and item.shape == () and item.dtype.kind == "i"
+astropy/table/table.py:        if col.shape == () or (col.shape[0] == 1 and self.columns):
+astropy/table/table.py:        if col.shape == ():
+astropy/cosmology/_src/tests/flrw/test_lambdacdm.py:    assert cosmo.comoving_distance(z1, z2).shape == output_shape
+astropy/cosmology/_src/tests/flrw/test_lambdacdm.py:        assert value_flat.shape == z.shape
+astropy/cosmology/_src/tests/flrw/test_lambdacdm.py:        assert value_2d.shape == z_reshape2d.shape
+astropy/cosmology/_src/tests/flrw/test_lambdacdm.py:        assert value_3d.shape == z_reshape3d.shape
+astropy/cosmology/_src/tests/flrw/test_lambdacdm.py:        assert value_flat.shape == z.shape
+astropy/cosmology/_src/tests/flrw/test_lambdacdm.py:        assert value_2d.shape == z_reshape2d.shape
+astropy/cosmology/_src/tests/flrw/test_lambdacdm.py:        assert value_3d.shape == z_reshape3d.shape
+astropy/cosmology/_src/tests/flrw/test_base.py:        assert value_flat.shape == z.shape
+astropy/cosmology/_src/tests/flrw/test_base.py:        assert value_2d.shape == z2d.shape
+astropy/cosmology/_src/tests/flrw/test_base.py:        assert value_3d.shape == z3d.shape
+astropy/cosmology/_src/tests/funcs/test_funcs.py:        assert z.shape == ()
+astropy/cosmology/_src/tests/funcs/test_comparison.py:        assert out.shape == (2, 2)
+astropy/cosmology/tests/traits/test_trait_scale_factor.py:    assert out.shape == arr.shape
+astropy/cosmology/tests/traits/test_trait_neutrino.py:    assert np.asarray(out).shape == ()
+astropy/cosmology/tests/traits/test_trait_matter.py:    assert out.shape == zin.shape
+astropy/convolution/tests/test_convolve.py:    # Test case: kernel.shape == NaN_region.shape
+astropy/convolution/tests/test_discretize.py:    assert values.shape == (35, 10)
+astropy/convolution/tests/test_kernel_class.py:        assert gauss.array.shape == (10, 10)
+astropy/uncertainty/tests/test_distribution.py:        assert self.distr.shape == (4,)
+astropy/uncertainty/tests/test_distribution.py:        assert self.distr.distribution.shape == (4, 10000)
+astropy/uncertainty/tests/test_distribution.py:        assert self.distr.shape == (4,)
+astropy/uncertainty/tests/test_distribution.py:        assert percs.shape == (3, 4)
+astropy/uncertainty/tests/test_distribution.py:        assert n_dist.distribution.shape == (4, 100)
+astropy/uncertainty/tests/test_distribution.py:        assert n_dist.shape == (4,)
+astropy/uncertainty/tests/test_distribution.py:        assert n_dist2.distribution.shape == (4, 20000)
+astropy/uncertainty/tests/test_distribution.py:        assert n_dist2.shape == (4,)
+astropy/uncertainty/tests/test_distribution.py:        assert p_dist.shape == (4,)
+astropy/uncertainty/tests/test_distribution.py:        assert p_dist.distribution.shape == (4, 100)
+astropy/uncertainty/tests/test_distribution.py:        assert p_min.shape == ()
+astropy/uncertainty/tests/test_distribution.py:    assert udist.shape == (2,)
+astropy/uncertainty/tests/test_distribution.py:    assert udist.distribution.shape == (2, 1000)
+astropy/uncertainty/tests/test_distribution.py:    assert udist.shape == (3,)
+astropy/uncertainty/tests/test_distribution.py:    assert udist.distribution.shape == (3, 1000)
+astropy/uncertainty/tests/test_distribution.py:    assert hist.shape == (2, 3, 10)
+astropy/uncertainty/tests/test_distribution.py:    assert bins.shape == (2, 3, 11)
+astropy/uncertainty/tests/test_distribution.py:    assert r.shape == c.shape + (2,)
+astropy/uncertainty/tests/test_distribution.py:    assert uint8.shape == uint32.shape + (4,)
+astropy/uncertainty/tests/test_distribution.py:        assert v.shape == item[0].shape
+astropy/uncertainty/tests/test_distribution.py:        assert self.d.shape == (3, 4)
+astropy/uncertainty/tests/test_distribution.py:            assert d_i.shape == self.d.shape + self.dtype[item].shape
+astropy/uncertainty/tests/test_distribution.py:            assert d_i.shape == np.ones(self.d.shape)[item].shape
+astropy/uncertainty/tests/test_functions.py:        assert ba.shape == shape
+astropy/uncertainty/core.py:            if samples.shape == ():
+astropy/uncertainty/core.py:            structured.shape = samples.shape[:-1]
+astropy/uncertainty/core.py:        if dtype.shape == () and dtype.itemsize == self.dtype.itemsize:
+astropy/uncertainty/distributions.py:    if lower.shape == () and upper.shape == ():
+astropy/stats/tests/test_funcs.py:        assert result.shape == (2,)
+astropy/stats/tests/test_funcs.py:        assert result.shape == (2,)
+astropy/stats/tests/test_funcs.py:        assert result.shape == (2,)
+astropy/stats/tests/test_funcs.py:        assert result.shape == (2, 3)
+astropy/stats/tests/test_funcs.py:        assert result.shape == (2, 3)
+astropy/stats/tests/test_funcs.py:    assert bin_ctr.shape == (nbins,)
+astropy/stats/tests/test_funcs.py:    assert bin_hw.shape == (nbins,)
+astropy/stats/tests/test_funcs.py:    assert p.shape == (nbins,)
+astropy/stats/tests/test_funcs.py:    assert perr.shape == (2, nbins)
+astropy/stats/tests/test_funcs.py:        assert bootresult.shape == (3, 2)
+astropy/stats/tests/test_biweight.py:        assert bw.shape == (ny, nx)
+astropy/stats/tests/test_biweight.py:        assert bw.shape == (ny, nx)
+astropy/stats/tests/test_sigma_clipping.py:    assert stats.mean().shape == shape
+astropy/stats/tests/test_sigma_clipping.py:    assert stats.mode().shape == shape
+astropy/stats/tests/test_sigma_clipping.py:    assert stats.var().shape == shape
+astropy/stats/tests/test_sigma_clipping.py:    assert stats.mad_std().shape == shape
+astropy/stats/tests/test_sigma_clipping.py:    assert stats.biweight_location().shape == shape
+astropy/stats/tests/test_sigma_clipping.py:    assert result1.shape == array.shape
+astropy/stats/tests/test_sigma_clipping.py:    assert result2.shape == array.shape
+astropy/stats/tests/test_sigma_clipping.py:    assert bound1.shape == bounds_shape
+astropy/stats/tests/test_sigma_clipping.py:    assert bound2.shape == bounds_shape
